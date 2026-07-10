@@ -119,43 +119,55 @@ h2{
 }
 
 /* IMAGE STRIPS */
-.images{
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:25px;
-}
 
-.image-box{
-  height:260px;
-  background:#ddd;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  font-size:22px;
-  color:#777;
-}
 
 /* DESTINATION CARDS */
-.cards{
-  display:grid;
-  grid-template-columns:repeat(4,1fr);
-  gap:30px;
+.destination-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:30px;
+    margin-top:50px;
 }
 
-.card{
-  height:220px;
-  background:linear-gradient(135deg,#ffd6e0,#c1e1ff);
-  border-radius:20px;
-  box-shadow:0 20px 40px rgba(0,0,0,0.25);
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  font-size:26px;
-  transition:0.4s;
+.destination-card{
+    position:relative;
+    overflow:hidden;
+    border-radius:20px;
+    box-shadow:0 18px 40px rgba(0,0,0,.25);
+    cursor:pointer;
 }
 
-.card:hover{
-  transform:scale(1.07);
+.destination-card img{
+    width:100%;
+    height:260px;
+    object-fit:cover;
+    transition:.6s;
+}
+
+.destination-card:hover img{
+    transform:scale(1.12);
+}
+
+.destination-name{
+    position:absolute;
+    bottom:0;
+    width:100%;
+    padding:18px;
+    text-align:center;
+    font-family:'Playfair Display',serif;
+    font-size:28px;
+    font-style:italic;
+    color:white;
+    background:linear-gradient(to top,
+    rgba(0,0,0,.85),
+    rgba(0,0,0,.05));
+    letter-spacing:1px;
+}
+
+.destination-card:hover .destination-name{
+    background:linear-gradient(to top,
+    rgba(255,122,162,.85),
+    rgba(0,0,0,.1));
 }
 
 /* SERVICES */
@@ -305,20 +317,73 @@ footer{
   </p>
 </section>
 
-<section class="images">
-  <div class="image-box">IMAGE SPACE</div>
-  <div class="image-box">IMAGE SPACE</div>
-  <div class="image-box">IMAGE SPACE</div>
-</section>
-
 <section>
-  <h2>Popular Destinations</h2>
-  <div class="cards">
-    <div class="card">Goa</div>
-    <div class="card">Bali</div>
-    <div class="card">Paris</div>
-    <div class="card">Manali</div>
-  </div>
+    <h2>Popular Destinations</h2>
+
+    <div class="destination-grid">
+
+        <div class="destination-card">
+            <img src="images/goa.jpg">
+            <div class="destination-name">Goa</div>
+        </div>
+
+        <div class="destination-card">
+            <img src="images/bali.jpg">
+            <div class="destination-name">Bali</div>
+        </div>
+
+        <div class="destination-card">
+            <img src="images/paris.jpg">
+            <div class="destination-name">Paris</div>
+        </div>
+
+        <div class="destination-card">
+            <img src="images/manali.jpg">
+            <div class="destination-name">Manali</div>
+        </div>
+
+        <div class="destination-card">
+            <img src="images/maldives.jpg">
+            <div class="destination-name">Maldives</div>
+        </div>
+
+        <div class="destination-card">
+            <img src="images/switzerland.jpg">
+            <div class="destination-name">Switzerland</div>
+        </div>
+
+        <div class="destination-card">
+            <img src="images/dubai.jpg">
+            <div class="destination-name">Dubai</div>
+        </div>
+
+        <div class="destination-card">
+            <img src="images/singapore.jpg">
+            <div class="destination-name">Singapore</div>
+        </div>
+
+        <div class="destination-card">
+            <img src="images/japan.jpg">
+            <div class="destination-name">Japan</div>
+        </div>
+
+        <div class="destination-card">
+            <img src="images/thailand.jpg">
+            <div class="destination-name">Thailand</div>
+        </div>
+
+        <div class="destination-card">
+            <img src="images/italy.jpg">
+            <div class="destination-name">Italy</div>
+        </div>
+
+        <div class="destination-card">
+            <img src="images/newyork.jpg">
+            <div class="destination-name">New York</div>
+        </div>
+
+    </div>
+
 </section>
 
 <section class="stats">
